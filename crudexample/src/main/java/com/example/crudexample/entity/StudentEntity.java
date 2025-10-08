@@ -1,5 +1,6 @@
 package com.example.crudexample.entity;
 
+import com.example.crudexample.enums.GenderEnum;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -18,4 +19,8 @@ public class StudentEntity {
     private String surname;
     @Column(name = "age")
     private Integer age;
+
+    @Column(name = "gender")
+    @Enumerated(EnumType.STRING)
+    private GenderEnum gender;
 }
