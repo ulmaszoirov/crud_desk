@@ -18,6 +18,7 @@ public class StudentEntity {
     @Column(name = "surname")
     private String surname;
     @Column(name = "age")
+
     private Integer age;
 
     @Column(name = "gender")
